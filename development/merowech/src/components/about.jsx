@@ -24,12 +24,12 @@ export function About() {
       </p>
 
       <p className="summary-text">
-        Over 9+ years of taking machine learning from research idea to working system, I have
-        combined 40+ peer-reviewed papers (incl. <em>NeurIPS, ICLR, ECML-PKDD, TMLR, XAI</em>) with
-        10+ years of full-stack development in Python and JavaScript, leading a €3M+, 10+ partner
-        applied-AI R&amp;D project from proposal to delivery, co-authoring DIN SPEC 91517 on
-        trustworthy AI, and shipping production models with industry partners such as Siemens,
-        Huawei, and Corpuls.
+        Over 9+ years of taking AI from research idea to deployed production system, I have combined
+        40+ peer-reviewed papers (incl. <em>NeurIPS, ICLR, ECML-PKDD, TMLR, XAI</em>) with 10+ years
+        of full-stack Python and TypeScript engineering, maintaining open-source PyPI libraries,
+        leading a €3M+, 10+ partner applied-AI consortium (co-authoring DIN SPEC 91517), and
+        embedding with industry teams such as Siemens, Huawei, and Corpuls to ship real-world ML
+        pipelines.
       </p>
     </section>
   );

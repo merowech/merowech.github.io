@@ -531,6 +531,7 @@
 }
 
 .entry-bullets a,
+.entry-compact-desc a,
 .story-paragraphs a,
 .story-milestone a,
 .about-paragraph a,
@@ -542,6 +543,7 @@
 }
 
 .entry-bullets a:hover,
+.entry-compact-desc a:hover,
 .story-paragraphs a:hover,
 .story-milestone a:hover,
 .about-paragraph a:hover,
@@ -1213,21 +1215,21 @@ dialog.site-dialog::backdrop {
   }
 
   #projects .cv-heading {
-    margin-block-end: 8pt;
+    margin-block-end: 7.5pt;
   }
 
   #projects .entry-list {
-    gap: 10pt;
+    gap: 9pt;
   }
 
   #projects .entry-row-sub {
-    margin-block: 1.5pt 3.5pt;
+    margin-block: 1.5pt 3pt;
   }
 
   #skills,
   #publications,
   #education {
-    padding-block-start: 10pt;
+    padding-block-start: 9.5pt;
   }
 
   /* About / Summary */
@@ -1288,6 +1290,7 @@ dialog.site-dialog::backdrop {
   /* Clean print links (still clickable in Save-as-PDF without underline clutter) */
   a,
   .entry-bullets a,
+  .entry-compact-desc a,
   .about-paragraph a,
   .pub-title-link {
     text-decoration: none;

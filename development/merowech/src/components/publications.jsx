@@ -31,7 +31,9 @@ const PUBLICATIONS = [
       "Explainable AI"
     ],
     "arxiv": null,
-    "links": {},
+    "links": {
+      "project": "https://patrick-knab.github.io/whats-in-the-bottle/"
+    },
     "bibtex": "@article{knab2026s,\n  title={What’s in the Bottle? A Survey and Roadmap of Concept Bottleneck Models},\n  author={Knab, Patrick and Steinmann, David and Bartelt, Christian and Kersting, Kristian and Schiele, Bernt and Seidl, Thomas and Schlegel, Udo and Stammer, Wolfgang},\n  journal={Transactions on Machine Learning Research (TMLR)},\n  year={2026}\n}"
   },
   {
@@ -82,7 +84,9 @@ const PUBLICATIONS = [
       "Explainable AI"
     ],
     "arxiv": null,
-    "links": {},
+    "links": {
+      "code": "https://github.com/visual-xai-for-time-series/counterfactual-explanations-for-time-series"
+    },
     "bibtex": "@inproceedings{schlegel2026if,\n  title={What-If Explanations Over Time: Counterfactuals for Time Series Classification},\n  author={Schlegel, Udo and Seidl, Thomas},\n  booktitle={World Conference on Explainable Artificial Intelligence (XAI)},\n  year={2026}\n}"
   },
   {
@@ -294,6 +298,57 @@ const PUBLICATIONS = [
     "arxiv": null,
     "links": {},
     "bibtex": "@inproceedings{rauscher2026visual,\n  title={Visual Boosting Techniques for Spatiotemporal Dense Pixel Visualizations},\n  author={Rauscher, Julius and Dennig, Frederik L and Schlegel, Udo and Keim, Daniel A and Schreck, Tobias},\n  booktitle={EuroVis Workshop on Visual Analytics (EuroVA)},\n  year={2026}\n}"
+  },
+  {
+    "id": "tavares2026explainable",
+    "citeKey": "tavares2026explainable",
+    "type": "inproceedings",
+    "title": "Explainable AI for Streaming Process Mining: Overview, Challenges and Outlook",
+    "authors": [
+      "Gabriel Marques Tavares",
+      "Daniel Schuster",
+      "Udo Schlegel"
+    ],
+    "venue": "World Conference on Explainable Artificial Intelligence (XAI)",
+    "venueBadge": "xAI",
+    "year": 2026,
+    "pages": "290",
+    "selected": false,
+    "featured": false,
+    "categories": [
+      "Explainable AI",
+      "Time Series"
+    ],
+    "arxiv": null,
+    "links": {},
+    "bibtex": "@inproceedings{tavares2026explainable,\n  title={Explainable AI for Streaming Process Mining: Overview, Challenges and Outlook},\n  author={Tavares, Gabriel Marques and Schuster, Daniel and Schlegel, Udo},\n  booktitle={World Conference on Explainable Artificial Intelligence (XAI)},\n  pages={290},\n  year={2026},\n  organization={Springer Nature}\n}"
+  },
+  {
+    "id": "rakuschek2026progressive",
+    "citeKey": "rakuschek2026progressive",
+    "type": "article",
+    "title": "Progressive Visual Segmentation of Vibration Signals to Detect Change Points",
+    "authors": [
+      "Julian Rakuschek",
+      "Johanna Schmidt",
+      "Udo Schlegel",
+      "Michèle Posch",
+      "Jutta Isopp",
+      "Tobias Schreck"
+    ],
+    "venue": "The Eurographics Association",
+    "venueBadge": "Eurographics",
+    "year": 2026,
+    "pages": "",
+    "selected": false,
+    "featured": false,
+    "categories": [
+      "Time Series",
+      "Visual Analytics"
+    ],
+    "arxiv": null,
+    "links": {},
+    "bibtex": "@article{rakuschek2026progressive,\n  title={Progressive Visual Segmentation of Vibration Signals to Detect Change Points},\n  author={Rakuschek, Julian and Schmidt, Johanna and Schlegel, Udo and Posch, Mich{\\`e}le and Isopp, Jutta and Schreck, Tobias},\n  year={2026},\n  publisher={The Eurographics Association}\n}"
   },
   {
     "id": "lan2025human",

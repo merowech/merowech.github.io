@@ -7,4 +7,4 @@ services:
       - ./merowech:/app
       - /app/node_modules
     environment:
-      - WATCHPACK_POLLING=true
+      - CHOKIDAR_USEPOLLING=true

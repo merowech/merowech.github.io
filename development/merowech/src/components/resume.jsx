@@ -19,15 +19,24 @@ const WORK_EXPERIENCE = [
       </>,
       <>
         Today I mentor a team of multiple PhD researchers, supervise Bachelor and Master theses, and
-        teach four graduate-level courses, while taking new ideas, such as{' '}
+        teach four graduate-level courses, while engineering and shipping open-source systems and
+        prototypes, including the{' '}
+        <a
+          href="https://github.com/visual-xai-for-time-series/counterfactual-explanations-for-time-series"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          counterfactuals-for-time-series (CFTS) PyPI package
+        </a>
+        ,{' '}
         <a
           href="https://github.com/lmu-dbs/cross-modal-pseudo-labeling-pipeline"
           target="_blank"
           rel="noopener noreferrer"
         >
           VLM-guided segmentation for waste sorting
-        </a>{' '}
-        and{' '}
+        </a>
+        , and{' '}
         <a
           href="https://github.com/merowech/exploring-clip-robustness-against-paraphrases"
           target="_blank"
@@ -35,32 +44,40 @@ const WORK_EXPERIENCE = [
         >
           paraphrase robustness for CLIP
         </a>
-        , from initial formulation to working prototypes.
+        .
       </>
     ],
     milestone: 'Mentoring multiple PhD researchers · 10+ co-authored papers & 4 graduate courses since 2025',
     bullets: [
       'Lead applied ML research on vision-language models, foundation-model robustness, and explainable AI; manage and mentor a team of multiple PhD researchers and supervise B.Sc. / M.Sc. theses',
       <>
-        Take new methods from idea to evaluated prototype, e.g.,{' '}
+        Engineer and ship research prototypes and open-source tooling, incl. the{' '}
+        <a
+          href="https://github.com/visual-xai-for-time-series/counterfactual-explanations-for-time-series"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          counterfactuals-for-time-series (CFTS) PyPI package
+        </a>{' '}
+        (XAI),{' '}
         <a
           href="https://github.com/lmu-dbs/cross-modal-pseudo-labeling-pipeline"
           target="_blank"
           rel="noopener noreferrer"
         >
-          VLM-guided pseudo-labeling for semantic segmentation in waste sorting
+          VLM-guided segmentation for waste sorting
         </a>{' '}
-        (ECML-PKDD) and{' '}
+        (ECML-PKDD), and{' '}
         <a
           href="https://github.com/merowech/exploring-clip-robustness-against-paraphrases"
           target="_blank"
           rel="noopener noreferrer"
         >
-          PRSM, a robustness measure for CLIP
+          PRSM for CLIP robustness
         </a>{' '}
         (MMM)
       </>,
-      'Transfer research into industry collaborations (e.g., Fraunhofer); co-authored 10+ papers and teach 4 graduate-level courses'
+      'Transfer applied AI methods into external industry collaborations (e.g., Fraunhofer); co-authored 10+ papers and teach 4 graduate-level courses'
     ]
   },
   {
@@ -77,7 +94,7 @@ const WORK_EXPERIENCE = [
     ],
     milestone: 'Shipped an 85%+ accuracy production classifier on live medical-device data',
     bullets: [
-      'Built and shipped a classifier (85%+ accuracy) that automatically labels incoming device data in a live production pipeline, improving downstream data quality',
+      'Designed, built, and deployed an automated time-series classifier (85%+ accuracy) into a live production inference pipeline labeling incoming medical-device telemetry',
       'Explored a multi-million-sample time-series dataset with DBSCAN, k-means, and deep clustering (IDEC) to surface patterns and groupings'
     ]
   },
@@ -229,11 +246,11 @@ const WORK_EXPERIENCE = [
     milestone: 'Independent ML & Data Science consulting across logistics, manufacturing & pharma',
     bullets: [
       <>
-        Built a Kafka data-streaming pipeline for anomaly detection for Körber Parcel Logistics,
-        handling <em>100 events per second</em>
+        Architected and shipped a live Kafka streaming pipeline for real-time anomaly detection at
+        Körber Parcel Logistics, handling <em>100 events per second</em>
       </>,
-      'Built a proof-of-concept multimodal database for EBZ Group that automated cost calculation on new inquiries through fast comparison of historical and new prices',
-      'Built a proof-of-concept explaining time-series classification models on Siemens Corporate Technology’s data; ran an AI workshop for Vetter Pharma’s controlling team'
+      'Embedded with EBZ Group to build an end-to-end multimodal database PoC automating inquiry cost estimation via fast retrieval over historical pricing',
+      'Delivered a customer-facing explainable time-series classification PoC on Siemens Corporate Technology’s industrial data; led hands-on AI workshops for Vetter Pharma’s controlling team'
     ]
   },
   {
@@ -282,6 +299,20 @@ const WORK_EXPERIENCE = [
 ];
 
 const PERSONAL_STORY_EXTRAS = [
+  {
+    id: 'event-promotions',
+    order: 0,
+    sideChapter: true,
+    company: 'Event Promotions',
+    companyUrl: 'https://event-promotions.com/',
+    location: 'Konstanz, Germany',
+    title: 'Stage Hand & Event Promoter',
+    years: 'May 2014 – Feb. 2015',
+    chapterTitle: 'Before Tech: Event Promotions & Backstage Work',
+    story: [
+      'Before taking my first student job at the university, I worked through Event Promotions as a stage hand for SSK and as an event promoter for AOK Baden-Württemberg and SÜDKURIER. Setting up events, coordinating on-site logistics, and approaching people directly at regional promotions taught me early how to communicate clearly and stay composed in fast-moving environments.'
+    ]
+  },
   {
     id: 'steinbeis-phd-internship',
     order: 3.5,
@@ -363,25 +394,26 @@ const PERSONAL_STORY_EXTRAS = [
 const SKILL_GROUPS = [
   {
     category: 'Programming',
-    items: 'Python, C/C++, JavaScript, TypeScript, Java, SQL, C#'
+    items: 'Python, C/C++, TypeScript, JavaScript, Java, SQL, C#'
   },
   {
     category: 'ML & Deep Learning',
     items:
-      'PyTorch, TensorFlow, Scikit-Learn, XGBoost, CatBoost, Transformers, VLMs (CLIP), GNNs, Clustering (DBSCAN, IDEC)'
+      'PyTorch, TensorFlow, Scikit-Learn, XGBoost, CatBoost, Transformers, VLMs (CLIP), LLMs & Agentic Workflows, GNNs'
   },
   {
-    category: 'Data & Engineering',
-    items: 'NumPy, Pandas, Docker, Kubernetes, Kafka, FastAPI, MLflow, AWS'
+    category: 'AI & Data Engineering',
+    items:
+      'Docker, Kubernetes, FastAPI, REST APIs, Kafka, MLflow, PyPI Packaging, CI/CD, AWS, NumPy, Pandas'
   },
   {
     category: 'Visualization & Web',
-    items: 'D3, React, Angular, Visual Analytics, Claude Code'
+    items: 'React, Angular, D3, Visual Analytics, Rapid Prototyping, Claude Code'
   },
   {
     category: 'Research Areas',
     items:
-      'Vision-Language Models, Explainable AI (LIME, SHAP, counterfactuals), Time Series, Robustness & Evaluation'
+      'Vision-Language Models, Explainable AI (LIME, SHAP, Counterfactuals), Time Series, Evaluation & Robustness'
   },
   {
     category: 'Languages',
@@ -445,6 +477,10 @@ const EDUCATION = [
       },
       { label: 'time-series-xai.dbvis.de', url: 'https://time-series-xai.dbvis.de/' },
       { label: 'GitHub Org', url: 'https://github.com/visual-xai-for-time-series' },
+      {
+        label: 'CFTS (GitHub)',
+        url: 'https://github.com/visual-xai-for-time-series/counterfactual-explanations-for-time-series'
+      },
       { label: 'TS-MULE (GitHub)', url: 'https://github.com/dbvis-ukon/ts-mule/' },
       {
         label: 'DAVOTS (GitHub)',
@@ -580,15 +616,15 @@ export function ExperienceSection() {
           <div className="story-intro-bar no-print">
             <p className="story-intro-note">
               How a student web-maintenance job in Konstanz grew into a decade of building
-              explainable AI across academia and industry, alongside years behind the bar in
-              Konstanz and Munich.
+              explainable AI across academia and industry, alongside side jobs in event promotions
+              and behind the bar in Konstanz and Munich.
             </p>
             <button
               type="button"
               className="minimal-toggle-btn story-order-btn"
               onClick={() => setChronological((prev) => !prev)}
             >
-              {chronological ? 'Order: 2015 → Present' : 'Order: Present → 2015'}
+              {chronological ? 'Order: 2014 → Present' : 'Order: Present → 2014'}
             </button>
           </div>
 
